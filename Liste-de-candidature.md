@@ -1,6 +1,7 @@
 **Scénario utilisateur:** <BR>
-En tant que utilisateur (gestionnaire), je peux consulter les candidatures pour pouvoir le filtrer. 
+En tant que utilisateur (gestionnaire), je peux consulter les candidatures pour pouvoir les traiter. 
 
-**Les tests fonctionnels:**<BR>
-La liste  de candidature affiche un tableau de 5 colonnes : nom, prénom,statut, session et date.<BR>
-Filtrer  par multicritères:nom, prénom,statut, session et date.
+**Les tests fonctionnels:**
+
+1.  La liste  de candidature affiche un tableau de 5 colonnes : nom, prénom,statut, session et date.
+1.  Filtrer  par multicritères:nom, prénom,statut, session et date.
