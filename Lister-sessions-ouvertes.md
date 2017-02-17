@@ -1,4 +1,4 @@
-En tant que visiteur je peux CONSULTER la liste des sessions ouvertes si bien que je peux voir les sessions qui m’intéresse si bien que je peux voir les sessions qui m'intéressent
+En tant que visiteur je peux CONSULTER la liste des sessions ouvertes si bien que je peux voir les sessions qui m’intéressent.
 
 ***
 
