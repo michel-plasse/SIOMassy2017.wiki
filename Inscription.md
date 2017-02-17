@@ -1,4 +1,4 @@
-# En tant que **visiteur **je peux_ m'inscrire sur le site_ afin de postuler pour une formation.
+# En tant que **visiteur **je peux _ m'inscrire sur le site_ afin de postuler pour une formation.
 
 ## Champs : 
 1. Nom.
