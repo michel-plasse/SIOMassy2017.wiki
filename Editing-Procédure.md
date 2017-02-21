@@ -22,4 +22,10 @@ insert into etat_candidature (id_etat_candidature, libelle) values
 (5,"liste d'attente"),  
 (6,"inscrit");  
  
-select * from etat_candidature;
+select * from etat_candidature;  
+
+### Pour "lister les formations"  
+
+
+INSERT INTO `agriote2017`.`formation` (`id_formation`, `nom`, `description`) VALUES ('', 'BTS SIO', 'le bts de l''amour');  
+INSERT INTO `agriote2017`.`formation` (`id_formation`, `nom`, `description`) VALUES ('', 'BTS SLIP', 'la formation qu\'il te faut !');
