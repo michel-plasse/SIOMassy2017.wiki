@@ -4,7 +4,6 @@ CREATE TRIGGER candidature_before_insert_trigger
 BEFORE INSERT ON candidature
 FOR EACH ROW
 BEGIN
-
   DECLARE v_est_ouverte BOOLEAN;
   DECLARE v_msg varchar(45);
   SELECT est_ouverte INTO v_est_ouverte FROM session_formation WHERE id_session=New.id_session;
