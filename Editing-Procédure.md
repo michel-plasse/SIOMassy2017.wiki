@@ -42,3 +42,4 @@ INSERT INTO candidature (id_personne, id_session, id_etat_candidature) VALUES
    (6, 1, 6),
    (1, 2, 4);
    
+### Pour "lister les sessions"
