@@ -1,4 +1,21 @@
-##A ajouter dans la procédure : 
+##A ajouter dans la procédure :
+delimiter §
+
+DROP PROCEDURE IF EXISTS agriote2017 §
+
+CREATE PROCEDURE agriote_2017()
+BEGIN
+  -- Désactiver contraintes de clé étrangère
+  SET FOREIGN_KEY_CHECKS = 0;
+  -- Vider les tables en repositionnant à 1 leur auto-incrément
+  TRUNCATE TABLE etat_candidature;
+  TRUNCATE TABLE candidature;
+  TRUNCATE TABLE session_formation;
+  TRUNCATE TABLE formation;
+  TRUNCATE TABLE personne;
+  
+  -- Réasactiver contraintes de clé étrangère
+  SET FOREIGN_KEY_CHECKS = 1;
 
 ### Pour "Inscription" :  
 
