@@ -24,7 +24,7 @@ insert into etat_candidature (id_etat_candidature, libelle) values
  
 select * from etat_candidature;  
 
-### Pour "lister les formations"  
+### Pour "lister les sessions"  
 
 
 INSERT INTO `agriote2017`.`formation` (`id_formation`, `nom`, `description`) VALUES ('', 'BTS SIO', 'le bts de l''amour');  
