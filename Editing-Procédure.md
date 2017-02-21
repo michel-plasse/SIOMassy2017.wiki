@@ -21,8 +21,7 @@ insert into etat_candidature (id_etat_candidature, libelle) values
 (4,"refusé"),    
 (5,"liste d'attente"),  
 (6,"inscrit");  
- 
-select * from etat_candidature;  
+
 
 ### Pour "lister les sessions"  
 
