@@ -9,5 +9,5 @@ Nom de la formation
 Descriptif  
 Lieu
 * Pour chacune, un lien accède au contenu de la formation correspondante
-* Mes formations s'affichent de celle ayant la date de commencement la plus proche à la plus éloignée
-* Les formations listées sont uniquement celles dont les inscriptions sont ouvertes
+* La liste est triée de la date de commencement la plus proche à la plus éloignée
+* Les sessions listées sont uniquement celles dont les inscriptions sont ouvertes
