@@ -1,3 +1,4 @@
+````
 DELIMITER $$
 DROP TRIGGER IF EXISTS candidature_before_insert_trigger$$
 CREATE TRIGGER candidature_before_insert_trigger 
@@ -13,3 +14,4 @@ BEGIN
     SET MESSAGE_TEXT=v_msg, MYSQL_ERRNO=3000;
   END if;
 END$$
+````
