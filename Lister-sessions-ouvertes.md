@@ -2,11 +2,12 @@ En tant que visiteur je peux CONSULTER la liste des sessions ouvertes si bien qu
 
 ***
 
-* Un lien me permet d'accéder au contenu de la formation
-* Sur chaque formation il faut que l'utilisateur puisse voir:  
+* Les sessions trouvées sont affichées sous forme de tableau
+* Chacune affiche :  
 Dates de début et de fin  
 Nom de la formation  
 Descriptif  
 Lieu
+* Pour chacune, un lien accède au contenu de la formation correspondante
 * Mes formations s'affichent de celle ayant la date de commencement la plus proche à la plus éloignée
-* Les formations listées sot uniquement celles dont les inscriptions sont ouvertes
+* Les formations listées sont uniquement celles dont les inscriptions sont ouvertes
