@@ -14,7 +14,7 @@ INSERT INTO personne (id_personne, nom, prenom, email, no_rue, rue, code_postal,
 
 ### Pour "Statut de la candidature" :     
 
-insert into etat_candidature (id_etat_candidature, libelle) values  
+INSERT INTO etat_candidature (id_etat_candidature, libelle) VALUES  
 (1,"reçu"),  
 (2,"convoqué"),  
 (3,"accepté"),  
