@@ -28,4 +28,6 @@ select * from etat_candidature;
 
 
 INSERT INTO `agriote2017`.`formation` (`id_formation`, `nom`, `description`) VALUES ('', 'BTS SIO', 'le bts de l''amour');  
-INSERT INTO `agriote2017`.`formation` (`id_formation`, `nom`, `description`) VALUES ('', 'BTS SLIP', 'la formation qu\'il te faut !');
+INSERT INTO `agriote2017`.`formation` (`id_formation`, `nom`, `description`) VALUES ('', 'BTS SLIP', 'la formation qu\'il te faut !');  
+INSERT INTO `agriote2017`.`session` (`id_formation`, `date_debut`, `date_fin`, `lieu`, `est_ouverte`) VALUES ('1', '2017-05-01', '2018-04-15', 'MASSY', '1');  
+INSERT INTO `agriote2017`.`session` (`id_formation`, `date_debut`, `date_fin`, `lieu`, `est_ouverte`) VALUES ('1', '2016-06-01', '2017-05-08', 'MASSY', '0');
