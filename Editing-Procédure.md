@@ -17,8 +17,8 @@ INSERT INTO personne VALUES
 insert into etat_candidature (id_etat_candidature, libelle) values  
 (1,"reçu"),  
 (2,"convoqué"),  
-(3,"accepté"),
-(4,"refusé"),  
+(3,"accepté"),  
+(4,"refusé"),    
 (5,"liste d'attente"),  
 (6,"inscrit");  
  
