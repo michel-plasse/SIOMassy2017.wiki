@@ -13,7 +13,7 @@ Les constantes devront être en majuscule.
 
 ## Structuration du code :   
 Le modèle MVC sera exprimé au travers de trois packages, « controller », « model » et « dao ».   
-Les classes de DAO seront affixées du mot « Home » et seront rangées dans un package « dao ». Les pages .jsp seront placées dans un dossier « JSP », les pages html dans un dossier « HTML » et les multimédias sous forme d’image dans le dossier « image ».   
+Les classes de DAO seront affixées du mot « Home » et seront rangées dans un package « dao ». Les pages .jsp seront placées dans un dossier « JSP », les pages html dans un dossier « WEB-INF» et les multimédias sous forme d’image dans le dossier « image ».   
 
 ## Test unitaires :   
 Les classes servant aux tests devront être nommées selon leur classe suffixée de « Test ».
