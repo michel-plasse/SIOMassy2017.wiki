@@ -8,7 +8,7 @@ Les classes seront nommées en suivant la notation Pascal, les méthodes, interf
 Les méthodes décriront clairement leur utilité en étant nommée par un verbe d’action voire un groupe verbal.   
 Les méthodes accesseurs et mutateurs, qui permettent de récupérer et affecter les valeurs de variables, seront préfixées de get ou set suivi du nom de la variable.  
 Les contrôleurs seront nommés selon leur fonction suffixée de « Servlet », ils suivront la notation Pascal.  
-Les .jsp seront nommées selon la notation camelCase.
+Les .jsp seront nommées selon la notation camelCase.  
 Les constantes devront être en majuscule.   
 
 ## Structuration du code :   
