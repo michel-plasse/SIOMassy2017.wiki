@@ -7,8 +7,8 @@ Les méthodes seront précédées par leur description générée en Javadoc, re
 Les classes seront nommées en suivant la notation Pascal, les méthodes, interfaces et variables quant à elles suivront la notation camelCase. Ces dernières ne contiendront ni chiffres ni caractères d’alphabets étendus (lettres accentués) ni caractères de ponctuation (trait d’union, ...).  
 Les méthodes décriront clairement leur utilité en étant nommée par un verbe d’action voire un groupe verbal.   
 Les méthodes accesseurs et mutateurs, qui permettent de récupérer et affecter les valeurs de variables, seront préfixées de get ou set suivi du nom de la variable.  
-Les contrôleurs seront nommés selon leur fonction suffixée de « Servlet », ils suivront la notation camelCase.  
-Les .jsp seront également nommées selon la notation camelCase.
+Les contrôleurs seront nommés selon leur fonction suffixée de « Servlet », ils suivront la notation Pascal.  
+Les .jsp seront nommées selon la notation camelCase.
 Les constantes devront être en majuscule.   
 
 ## Structuration du code :   
