@@ -56,14 +56,14 @@ BEGIN
 	(2, 1, '2016-06-01', '2017-05-08', 'MASSY', 0),
 	(3, 2, '2017-04-03', '2018-04-02', 'MASSY', 1);
 	
-	INSERT INTO candidature (id_personne, id_session, id_etat_candidature) VALUES 
-	(1, 1, 1), 
-	(2, 1, 2), 
-	(3, 1, 3),
-	(4, 1, 4),
-	(5, 1, 5),
-	(6, 1, 6),
-	(1, 2, 4);
+	INSERT INTO candidature (id_personne, id_session, id_etat_candidature, date_effectue) VALUES 
+	(1, 1, 1, '2018-01-15'), 
+        (2, 1, 2, '2018-01-18'), 
+        (3, 1, 3, '2018-02-03'),
+        (4, 1, 4, '2018-02-05'),
+        (5, 1, 5, '2018-02-25'),
+        (6, 1, 6, '2018-02-26'),
+        (1, 3, 4, '2018-02-26');
     COMMIT;
   END;
 END $$
