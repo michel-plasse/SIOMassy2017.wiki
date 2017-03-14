@@ -24,3 +24,21 @@ Mot de passe (_doit contenir au moins une majuscule, un chiffre et un caractère
 1. En cas de succès de création du compte, le candidat est redirigé vers son espace personnel.  
 
 1. Un e-mail de confirmation est envoyé suite à la création du compte.
+
+## Diagramme de séquence
+<pre>
+@startuml
+Navigateur -> Controleur : POST inscrire
+Controleur -> Controleur : Génère un jeton (token) aléatoire
+Controleur -> Modele : personne = new Personne(..., jeton, ...)
+Controleur -> PersonneDao : insert(personne)
+Controleur -> Serveur_SMTP : envoi mail avec un lien vers confirmerInscription?token=jeton
+Controleur -> Vue : inscrireOk.jsp
+Vue -> Navigateur : "Vous êtes inscrit. Validez le lien dans le mail transmis"
+
+== Confirmation ==
+Navigateur -> Controleur : GET confirmerInscription?token=jeton
+Controleur -> PersonneDao : confirmer(String token)
+@enduml
+</pre>
+(voir le résultat UML sur <a href="http://www.plantuml.com/plantuml">http://www.plantuml.com/plantuml</a>)
