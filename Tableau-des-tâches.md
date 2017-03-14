@@ -1,33 +1,175 @@
-<table><tr><th>Service</th>	<th>Tâche</th>	<th>Priorité</th></tr>
-            <tr><td>Gestion des utilisateurs	</td><td></td><td></td></tr>
-                <tr><td></td><td>S'inscrire</td></tr>  
-                <tr><td></td><td>Rappel du mot de passe (mdp perdu)</td></tr>
-                <tr><td></td><td>Batch d'élimination des utilisateurs non validés</td></tr>  
-                <tr><td></td><td>Lister les utilisateurs</td></tr>		
-            <tr><td>Gestion des sessions	</td></tr>  
-                <tr><td></td><td>Lister les sessions ouvertes</td></tr>  
-                <tr><td></td><td>Lister les sessions passées</td></tr>  
-                <tr><td></td><td>Ajouter une session</td></tr>		
-            <tr><td>Gestion des candidatures	</td></tr>  
-                <tr><td></td><td>Postuler</td></tr>  
-                <tr><td></td><td>Filtrer les candidatures</td></tr>  
-                <tr><td></td><td>Suivre la candidature (modifier statut)</td></tr>  
-                <tr><td></td><td>Statistiques sur les candidatures</td></tr>		
-            <tr><td>Gestion de l'espace personnel	</td></tr>  
-                <tr><td></td><td>Féderer les actions relatives à l'espace personnel</td></tr>		
-            <tr><td>Gestion des évaluations	</td></tr>  
-                <tr><td></td><td>Créer une évaluation</td></tr>  
-                <tr><td></td><td>Rentrer des notes</td></tr>  
-                <tr><td></td><td>Consulter les notes (stagiaire)</td></tr>  
-                <tr><td></td><td>Consulter les notes (formateur)</td></tr>  
-                <tr><td></td><td>Créer un QCM</td></tr>  
-                <tr><td></td><td>Passer un QCM</td></tr>  
-                <tr><td></td><td>Evaluations à venir</td></tr>		
-            <tr><td>Gestion des projets	</td></tr>  
-                <tr><td></td><td>Créer un projet (formateur)</td></tr>  
-                <tr><td></td><td>Créer une équipe (stagiaire)</td></tr>  
-                <tr><td></td><td>Gérer une équipe (stagiaire)</td></tr>		
-            <tr><td>Gestion des stagiaires	</td></tr>  
-                <tr><td></td><td>Trombinoscope</td></tr>  
-                <tr><td></td><td>Feuille de présence</td></tr>
-        </table>
+<h1>Fonctionnalités</h1>
+<table border="1">
+  <tbody>
+    <tr>
+      <th>Grande fonctionnalité</th>
+      <th>Fonctionnalité</th>
+      <th>Priorité</th>
+    </tr>
+    <tr>
+      <td>Gestion des utilisateurs</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>S'inscrire</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>Rappel du mot de passe (mdp perdu)</td>
+      <td>6</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>Batch d'élimination des utilisateurs non validés</td>
+      <td>8</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>Lister les utilisateurs</td>
+      <td>7</td>
+    </tr>
+    <tr>
+      <td>Gestion des sessions</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>Lister les sessions ouvertes</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>Lister les sessions passées</td>
+      <td>8</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>Ajouter une session</td>
+      <td>7</td>
+    </tr>
+    <tr>
+      <td>Gestion des candidatures</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>Postuler</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>Filtrer les candidatures</td>
+      <td>4</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>Suivre la candidature (modifier statut)</td>
+      <td>5</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>Statistiques sur les candidatures</td>
+      <td>7</td>
+    </tr>
+    <tr>
+      <td>Gestion de l'espace personnel</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>Féderer les actions relatives à l'espace personnel</td>
+      <td>5</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>Ajouter/modifier sa photo</td>
+      <td>5</td>
+    </tr>
+    <tr>
+      <td>Gestion des évaluations</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>Créer une évaluation</td>
+      <td>5</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>Rentrer des notes (Ajax possible)</td>
+      <td>5</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>Consulter les notes (stagiaire)</td>
+      <td>6</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>Consulter notes et évaluations futures sur mobile</td>
+      <td>6</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>Consulter les notes (formateur)</td>
+      <td>6</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>Créer un QCM</td>
+      <td>7</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>Passer un QCM</td>
+      <td>7</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>Evaluations à venir</td>
+      <td>6</td>
+    </tr>
+    <tr>
+      <td>Gestion des projets</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>Créer un projet (formateur)</td>
+      <td>7</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>Créer une équipe (stagiaire)</td>
+      <td>7</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>Gérer une équipe (stagiaire)</td>
+      <td>7</td>
+    </tr>
+    <tr>
+      <td>Gestion des stagiaires</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>Trombinoscope</td>
+      <td>5</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>Feuille de présence</td>
+      <td>6</td>
+    </tr>
+  </tbody>
+</table>
