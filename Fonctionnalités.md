@@ -1,4 +1,3 @@
-<h1>Fonctionnalités</h1>
 <table border="1">
   <tbody>
     <tr>
