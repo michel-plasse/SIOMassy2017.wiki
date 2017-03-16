@@ -28,10 +28,14 @@ Mot de passe (_doit contenir au moins une majuscule, un chiffre et un caractère
 ## Diagramme de séquence
 <pre>
 @startuml
+Navigateur -> Controleur : GET inscrire
+Controleur -> Vue : formInscription.jsp
+Vue -> Navigateur : formulaire d'inscription
 Navigateur -> Controleur : POST inscrire
 Controleur -> Controleur : Génère un jeton (token) aléatoire
 Controleur -> Modele : personne = new Personne(..., jeton, ...)
 Controleur -> PersonneDao : insert(personne)
+PersonneDao -> SGBD : INSERT INTO personne(...)
 Controleur -> Serveur_SMTP : envoi mail avec un lien vers confirmerInscription?token=jeton
 Controleur -> Vue : inscrireOk.jsp
 Vue -> Navigateur : "Vous êtes inscrit. Validez le lien dans le mail transmis"
@@ -39,6 +43,8 @@ Vue -> Navigateur : "Vous êtes inscrit. Validez le lien dans le mail transmis"
 == Confirmation ==
 Navigateur -> Controleur : GET confirmerInscription?token=jeton
 Controleur -> PersonneDao : confirmer(String token)
+Controleur -> Vue : inscriptionConfirmee.jsp
+Vue -> Navigateur : "Votre inscription est confirmée"
 @enduml
 </pre>
 (voir le résultat UML sur <a href="http://www.plantuml.com/plantuml">http://www.plantuml.com/plantuml</a>)
