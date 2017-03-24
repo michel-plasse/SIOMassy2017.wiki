@@ -46,19 +46,23 @@
       <td></td>
       <td>Lister les sessions ouvertes</td>
       <td>2</td>
+      <td>/</td>
     </tr>
     <tr>
       <td></td>
       <td>Lister les sessions passées</td>
       <td>8</td>
+      <td>/</td>
     </tr>
     <tr>
       <td></td>
       <td>Ajouter une session</td>
       <td>7</td>
+      <td>/</td>
     </tr>
     <tr>
       <td>Gestion des candidatures</td>
+      <td></td>
       <td></td>
       <td></td>
     </tr>
@@ -72,19 +76,23 @@
       <td></td>
       <td>Filtrer les candidatures</td>
       <td>4</td>
+      <td>/</td>
     </tr>
     <tr>
       <td></td>
       <td>Suivre la candidature (modifier statut)</td>
       <td>5</td>
+      <td>/</td>
     </tr>
     <tr>
       <td></td>
       <td>Statistiques sur les candidatures</td>
       <td>7</td>
+      <td>/</td>
     </tr>
     <tr>
       <td>Gestion de l'espace personnel</td>
+      <td></td>
       <td></td>
       <td></td>
     </tr>
@@ -98,9 +106,11 @@
       <td></td>
       <td>Ajouter/modifier sa photo</td>
       <td>5</td>
+      <td>/</td>
     </tr>
     <tr>
       <td>Gestion des évaluations</td>
+      <td></td>
       <td></td>
       <td></td>
     </tr>
