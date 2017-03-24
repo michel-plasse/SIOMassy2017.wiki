@@ -148,7 +148,7 @@
       <td></td>
       <td>Créer un QCM</td>
       <td>7</td>
-      <td>/</td>
+      <td>thomas(option)</td>
     </tr>
     <tr>
       <td></td>
