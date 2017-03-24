@@ -16,7 +16,7 @@
       <td></td>
       <td>S'inscrire</td>
       <td>1</td>
-      <td>/</td>
+      <td>Gwen Wendy</td>
     </tr>
     <tr>
       <td></td>
@@ -46,7 +46,7 @@
       <td></td>
       <td>Lister les sessions ouvertes</td>
       <td>2</td>
-      <td>/</td>
+      <td>Thomas Adrien</td>
     </tr>
     <tr>
       <td></td>
@@ -76,7 +76,7 @@
       <td></td>
       <td>Filtrer les candidatures</td>
       <td>4</td>
-      <td>/</td>
+      <td>Sonia Amilton</td>
     </tr>
     <tr>
       <td></td>
@@ -104,9 +104,9 @@
     </tr>
     <tr>
       <td></td>
-      <td>Ajouter/modifier sa photo</td>
+      <td>Ajouter/modifier sa photo (mobile)</td>
       <td>5</td>
-      <td>/</td>
+      <td>Amilton</td>
     </tr>
     <tr>
       <td>Gestion des évaluations</td>
