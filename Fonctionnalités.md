@@ -100,6 +100,7 @@
       <td></td>
       <td>Créer une évaluation</td>
       <td>5</td>
+      <td>Thomas</td>
     </tr>
     <tr>
       <td></td>
