@@ -206,7 +206,7 @@
     </tr>
     <tr>
       <td>Gestion espace personnel Formateurs</td>
-      <td></td>
+      <td>(Consultation espace personnel)</td>
       <td></td>
       <td></td>
     </tr>
