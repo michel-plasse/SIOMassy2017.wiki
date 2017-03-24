@@ -60,6 +60,7 @@
       <td></td>
       <td>Postuler</td>
       <td>3</td>
+      <td>Ghislain/Xavier</td>
     </tr>
     <tr>
       <td></td>
