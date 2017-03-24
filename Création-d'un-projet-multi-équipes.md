@@ -1,9 +1,11 @@
 
-**Scénario utilisateur: **
+## Scénario utilisateur
 
-En tant que Formateur, je peux créer un projet multi-équipes pour permettre aux stagiaires de créer des groupes de travail.
+En tant que formateur,<br/>
+je peux créer un projet multi-équipes<br/>
+pour permettre aux stagiaires de créer des groupes de travail.
 
-**Tests fonctionnels:**
+## Tests fonctionnels
 
 1. Les champs session de formation, sujet, date limite sont obligatoires, une description optionnelle.
 1. La session de formation doit être en cours.
