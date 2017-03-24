@@ -10,6 +10,7 @@
       <td>Gestion des utilisateurs</td>
       <td></td>
       <td></td>
+      <td></td>
     </tr>
     <tr>
       <td></td>
@@ -21,19 +22,23 @@
       <td></td>
       <td>Rappel du mot de passe (mdp perdu)</td>
       <td>6</td>
+      <td>/</td>
     </tr>
     <tr>
       <td></td>
       <td>Batch d'élimination des utilisateurs non validés</td>
       <td>8</td>
+      <td>/</td>
     </tr>
     <tr>
       <td></td>
       <td>Lister les utilisateurs</td>
       <td>7</td>
+      <td>/</td>
     </tr>
     <tr>
       <td>Gestion des sessions</td>
+      <td></td>
       <td></td>
       <td></td>
     </tr>
