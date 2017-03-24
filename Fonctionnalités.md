@@ -204,6 +204,11 @@
       <td>6</td>
       <td>Gwen</td>
     </tr>
-
+    <tr>
+      <td>Gestion des Formateurs</td>
+      <td></td>
+      <td></td>
+      <td>Xavier</td>
+    </tr>
   </tbody>
 </table>
