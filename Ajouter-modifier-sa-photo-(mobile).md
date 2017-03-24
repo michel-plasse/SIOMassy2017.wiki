@@ -3,6 +3,6 @@
 ### Champs :
 1. Nom du fichier de photo
 
-### Les tests fonctionnels:
+### Les tests:
 1. Le nom du fichier de Photo est obligatoire
 1. La taille de photo ne doit pas passer à 3Mo 
