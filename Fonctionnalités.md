@@ -15,6 +15,7 @@
       <td></td>
       <td>S'inscrire</td>
       <td>1</td>
+      <td>/</td>
     </tr>
     <tr>
       <td></td>
