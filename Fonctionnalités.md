@@ -205,8 +205,20 @@
       <td>Gwen</td>
     </tr>
     <tr>
-      <td>Gestion des Formateurs</td>
+      <td>Gestion espace personnel Formateurs</td>
       <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>Lister projets</td>
+      <td></td>
+      <td>Xavier</td>
+    </tr>
+ <tr>
+      <td></td>
+      <td>Lister evaluations</td>
       <td></td>
       <td>Xavier</td>
     </tr>
