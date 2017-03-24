@@ -107,6 +107,7 @@
       <td></td>
       <td>Rentrer des notes (Ajax possible)</td>
       <td>5</td>
+      <td>Adrien</td>
     </tr>
     <tr>
       <td></td>
@@ -117,6 +118,7 @@
       <td></td>
       <td>Consulter notes et évaluations futures sur mobile</td>
       <td>6</td>
+      <td>Amilton</td>
     </tr>
     <tr>
       <td></td>
