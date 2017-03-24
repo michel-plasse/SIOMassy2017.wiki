@@ -86,6 +86,7 @@
       <td></td>
       <td>Féderer les actions relatives à l'espace personnel</td>
       <td>5</td>
+      <td>Wendy</td>
     </tr>
     <tr>
       <td></td>
