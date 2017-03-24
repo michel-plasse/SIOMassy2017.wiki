@@ -4,6 +4,7 @@
       <th>Grande fonctionnalité</th>
       <th>Fonctionnalité</th>
       <th>Priorité</th>
+      <th>Qui s'en charge</th>
     </tr>
     <tr>
       <td>Gestion des utilisateurs</td>
