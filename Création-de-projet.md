@@ -1,13 +1,14 @@
 
 **Scénario utilisateur: **
 
-En tant que Formateur, je peux créer un projet Multi-équipés pour permettre aux stagiaires des créer des groupes de travail.
+En tant que Formateur, je peux créer un projet multi-équipes pour permettre aux stagiaires de créer des groupes de travail.
 
-**Les testes fonctionnels:**
+**Tests fonctionnels:**
 
-Les champs<br>
-  -date de création du projet est obligatoire.<br>
-   -sujet de projet est obligatoire<br>
-   -créateur de projet est obligatoire
-
-Lors de la création de projet deux vues sont affiches dans l'espace de formateurs et de stagiaires.
+1. Les champs session de formation, sujet, date limite sont obligatoires, une description optionnelle.
+1. La session de formation doit être en cours.
+1. La date de création est positionnée par l'application.
+1. Le propriétaire du projet est positionné au formateur l'ayant créé.
+1. La date limite doit être au plus la date de fin de la session.
+1. Une fois créé, le projet apparait dans l'espace personnel du formateur.
+1. Il apparait aussi dans l'espace personnel des étudiants de la session concernée.
