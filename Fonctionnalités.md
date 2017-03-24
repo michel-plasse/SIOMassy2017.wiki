@@ -130,6 +130,7 @@
       <td></td>
       <td>Consulter les notes (stagiaire)</td>
       <td>6</td>
+      <td>/</td>
     </tr>
     <tr>
       <td></td>
@@ -141,24 +142,29 @@
       <td></td>
       <td>Consulter les notes (formateur)</td>
       <td>6</td>
+      <td>/</td>
     </tr>
     <tr>
       <td></td>
       <td>Créer un QCM</td>
       <td>7</td>
+      <td>/</td>
     </tr>
     <tr>
       <td></td>
       <td>Passer un QCM</td>
       <td>7</td>
+      <td>/</td>
     </tr>
     <tr>
       <td></td>
       <td>Evaluations à venir</td>
       <td>6</td>
+      <td>/</td>
     </tr>
     <tr>
       <td>Gestion des projets</td>
+      <td></td>
       <td></td>
       <td></td>
     </tr>
@@ -172,14 +178,17 @@
       <td></td>
       <td>Créer une équipe (stagiaire)</td>
       <td>7</td>
+      <td>/</td>
     </tr>
     <tr>
       <td></td>
       <td>Gérer une équipe (stagiaire)</td>
       <td>7</td>
+      <td>/</td>
     </tr>
     <tr>
       <td>Gestion des stagiaires (Gwen)</td>
+      <td></td>
       <td></td>
       <td></td>
     </tr>
