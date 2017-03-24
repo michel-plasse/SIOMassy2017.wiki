@@ -148,13 +148,13 @@
       <td></td>
       <td>Créer un QCM</td>
       <td>7</td>
-      <td>thomas(option)</td>
+      <td>Thomas/Ghislain</td>
     </tr>
     <tr>
       <td></td>
       <td>Passer un QCM</td>
       <td>7</td>
-      <td>/</td>
+      <td>Thomas/Ghislain</td>
     </tr>
     <tr>
       <td></td>
