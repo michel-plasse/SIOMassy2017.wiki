@@ -1,4 +1,4 @@
-## En tant que utilisateur, je peux _**ajouter ou modifier mon photo**_ pour être reconnu plus facilement.
+## En tant que utilisateur, je peux _ajouter ou modifier mon photo_ pour être reconnu plus facilement.
 
 ### Champs :
 1. Nom du fichier de photo
