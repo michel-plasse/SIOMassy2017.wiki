@@ -2,7 +2,7 @@
 En tant que utilisateur, je peux ajouter ou modifier mon photo pour être reconnu plus facilement.
 
 # Champs :
-1. Nom du fichier du photo
+1. Nom du fichier de photo
 
 # Les tests fonctionnels:
 1. Le nom du fichier de Photo est obligatoire
