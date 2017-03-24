@@ -149,6 +149,7 @@
       <td></td>
       <td>Créer un projet (formateur)</td>
       <td>7</td>
+      <td>Sonia</td>
     </tr>
     <tr>
       <td></td>
