@@ -1,16 +1,9 @@
-# En tant que **visiteur** je peux _m'inscrire sur le site_ afin de postuler pour une formation.
+En tant que **visiteur**  
+je peux _m'inscrire sur le site_  
+afin de postuler pour une formation.
 
-## Champs : 
-1. Nom.
-1. Prénom
-1. Adresse (numéro de rue, rue, code postal, ville, pays).
-1. E-mail.
-1. Numéro de téléphone.
-1. Mot de passe.
-1. Confirmation du mot de passe.
-1. Bouton 'valider'.
 
-## Tests : 
+## Tests fonctionnels : 
 1. L'e-mail ne doit pas déjà être utilisé par un candidat.
 1. Les champs doivent être remplis comme tel :  
 Nom, prénom (_pas de chiffre, pas de caractères spéciaux sauf accents, tiret et apostrophe_).  
