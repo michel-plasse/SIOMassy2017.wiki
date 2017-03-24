@@ -168,13 +168,15 @@
     </tr>
     <tr>
       <td></td>
-      <td>Trombinoscope (Gwen)</td>
+      <td>Trombinoscope</td>
       <td>5</td>
+      <td>Gwen</td>
     </tr>
     <tr>
       <td></td>
-      <td>Feuille de présence (Gwen)</td>
+      <td>Feuille de présence</td>
       <td>6</td>
+      <td>Gwen</td>
     </tr>
 
   </tbody>
