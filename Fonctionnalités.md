@@ -178,7 +178,7 @@
       <td></td>
       <td>Créer une équipe (stagiaire)</td>
       <td>7</td>
-      <td>/</td>
+      <td>Ghislain</td>
     </tr>
     <tr>
       <td></td>
