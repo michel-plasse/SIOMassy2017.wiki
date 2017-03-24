@@ -156,19 +156,20 @@
       <td>7</td>
     </tr>
     <tr>
-      <td>Gestion des stagiaires</td>
+      <td>Gestion des stagiaires (Gwen)</td>
       <td></td>
       <td></td>
     </tr>
     <tr>
       <td></td>
-      <td>Trombinoscope</td>
+      <td>Trombinoscope (Gwen)</td>
       <td>5</td>
     </tr>
     <tr>
       <td></td>
-      <td>Feuille de présence</td>
+      <td>Feuille de présence (Gwen)</td>
       <td>6</td>
     </tr>
+
   </tbody>
 </table>
