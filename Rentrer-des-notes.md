@@ -1,6 +1,8 @@
-# Tests fonctionnels
+# Scénario utilisateur
 
-### En tant que formateur, je peux rentrer les notes d'une évaluation si bien qu'elles seront exploitables par n'importe qui.
+En tant que formateur, je peux rentrer les notes d'une évaluation si bien qu'elles seront exploitables par n'importe qui.
+
+# Tests fonctionnels
 
 1. Le formateur ne peut attribuer une note qu'à ses évaluations.
 2. Le formateur ne peut rentrer qu'une note par étudiant par évaluation.
