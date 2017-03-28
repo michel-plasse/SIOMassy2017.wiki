@@ -1,4 +1,3 @@
-````
 # Trigger candidature
 ````
 DELIMITER $$
@@ -16,7 +15,9 @@ BEGIN
     SET MESSAGE_TEXT=v_msg, MYSQL_ERRNO=3000;
   END if;
 END$$
+
 ````
+***
 # Trigger session_formation
 ````
 DELIMITER $$
