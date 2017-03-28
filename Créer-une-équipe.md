@@ -16,6 +16,7 @@ si bien que le formateur n'a pas à s'en charger et laisse les stagiaires s'orga
 ## ----
 
 7*. Un stagiaire peut envoyer une "demande" d'ajout au stagiaire gérant l'équipe.
+
 8*. Un membre n'est pas automatiquement ajouté à une équipe, il doit valider "son positionnement" (confirmation par mail?)
 
 * possible évolution
