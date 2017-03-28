@@ -1,4 +1,6 @@
 ````
+# Trigger candidature
+````
 DELIMITER $$
 DROP TRIGGER IF EXISTS candidature_before_insert_trigger$$
 CREATE TRIGGER candidature_before_insert_trigger 
@@ -15,3 +17,18 @@ BEGIN
   END if;
 END$$
 ````
+# Trigger session_formation
+````
+DELIMITER $$
+
+DROP TRIGGER IF EXISTS before_insert_session$$
+Create trigger before_insert_session before insert
+ON session_formation FOR each row
+BEGIN
+	declare v_msg varchar(400);
+    IF New.date_debut > New.date_fin THEN
+		SET v_msg = CONCAT('nouvelle Session non créée, erreur sur les dates');
+		SIGNAL SQLSTATE '45000'
+		SET MESSAGE_TEXT=v_msg, MYSQL_ERRNO=3001;
+	END IF;
+END $$
