@@ -29,7 +29,7 @@ BEGIN
     START TRANSACTION;
 	-- Insérer les données dans l'ordre des contraintes
 	-- d'intégrité référentielle
-	INSERT INTO personne VALUES
+	INSERT INTO personne (id_personne, nom, prenom, email, no_rue, rue, code_postal, ville, pays, mot_de_passe, no_tel, photo, token, est_valide) VALUES
 	(1, 'Leto','Elias','leto@yahoo.com',12,'rue du chat',75001,'Paris','France','Jesuisunchat123!', 'plop', 'plop', 'plop' ,0),
 	(2, 'Yuuki', 'Gertrude', 'gyuuki@wanadoo.fr', 16, 'avenue des papillons', 69000, 'Lyon', 'France', 'Jaimelaneige345?', 'plop', 'plop', 'plop' ,0),
 	(3, 'Scout', 'Luke', 'vader@lycos.fr', 29, 'boulevard du tank', 89000, 'Auxerre', 'France', 'Jesuistonpère99/', 'plop', 'plop', 'plop' ,0),
