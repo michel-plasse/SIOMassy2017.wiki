@@ -66,6 +66,16 @@ BEGIN
         (1, 3, 4, '2018-02-26');
     COMMIT;
   END;
+DROP TRIGGER IF EXISTS before_insert_session$$
+Create trigger before_insert_session before insert
+ON session_formation FOR each row
+BEGIN
+	declare v_msg varchar(400);
+    IF New.date_debut > New.date_fin THEN
+		SET v_msg = CONCAT('nouvelle Session non créée, erreur sur les dates');
+		SIGNAL SQLSTATE '45000'
+		SET MESSAGE_TEXT=v_msg, MYSQL_ERRNO=3001;
+	END IF;
 END $$
 
 CALL agriotes2017_reset() $$	
