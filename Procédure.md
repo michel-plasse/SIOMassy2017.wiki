@@ -30,14 +30,14 @@ BEGIN
 	-- Insérer les données dans l'ordre des contraintes
 	-- d'intégrité référentielle
 	INSERT INTO personne (id_personne, nom, prenom, email, no_rue, rue, code_postal, ville, pays, mot_de_passe, no_tel, photo, token, est_valide) VALUES
-	(1, 'Leto','Elias','leto@yahoo.com',12,'rue du chat',75001,'Paris','France','Jesuisunchat123!', 'plop', 'plop', 'plop' ,0),
-	(2, 'Yuuki', 'Gertrude', 'gyuuki@wanadoo.fr', 16, 'avenue des papillons', 69000, 'Lyon', 'France', 'Jaimelaneige345?', 'plop', 'plop', 'plop' ,0),
-	(3, 'Scout', 'Luke', 'vader@lycos.fr', 29, 'boulevard du tank', 89000, 'Auxerre', 'France', 'Jesuistonpère99/', 'plop', 'plop', 'plop' ,0),
-	(4, 'Bond', 'Julie', 'pasjamesbond@free.fr', 5, 'chemin de la voiture', 89100, 'Sens', 'France', 'Jesuis1espion!', 'plop', 'plop', 'plop' ,0),
-	(5, 'Loganlapointe', 'Bob', 'bob@viril.com', 26,'rue des chats', 75029, 'Meow', 'Irlande', 'Jaimeleschats777-', 'plop', 'plop', 'plop' ,0),
-	(6, 'Titteh', 'Serena', 'des@tits.com', 8, 'chemin des voisins', 59000, 'Lille', 'France', 'adri1cestpourTOI?', 'plop', 'plop', 'plop' ,0),
-	(7, 'Luc', 'Lana', 'blblblbl@essef.com', 18,'avenue du derrière', 14360, 'Trouville', 'Thailande', 'Jaimelestomates888!', 'plop', 'plop', 'plop' ,0),
-	(8, 'Dicoco', 'Margeriti', 'bgpenne@caramail.fr', 69, 'boulevard du chemin', 40100, 'Bologne', 'Italie', '+grandde14cm', 'plop', 'plop', 'plop' ,0);
+	(1, 'Leto','Elias','leto@yahoo.com','12','rue du chat','75001','Paris','France','Jesuisunchat123!', 'plop', 'plop', 'plop' ,0),
+	(2, 'Yuuki', 'Gertrude', 'gyuuki@wanadoo.fr', '16', 'avenue des papillons', '69000', 'Lyon', 'France', 'Jaimelaneige345?', 'plop', 'plop', 'plop' ,0),
+	(3, 'Scout', 'Luke', 'vader@lycos.fr', '29', 'boulevard du tank', '89000', 'Auxerre', 'France', 'Jesuistonpère99/', 'plop', 'plop', 'plop' ,0),
+	(4, 'Bond', 'Julie', 'pasjamesbond@free.fr', '5', 'chemin de la voiture', '89100', 'Sens', 'France', 'Jesuis1espion!', 'plop', 'plop', 'plop' ,0),
+	(5, 'Loganlapointe', 'Bob', 'bob@viril.com', '26','rue des chats', '75029', 'Meow', 'Irlande', 'Jaimeleschats777-', 'plop', 'plop', 'plop' ,0),
+	(6, 'Titteh', 'Serena', 'des@tits.com', '8', 'chemin des voisins', '59000', 'Lille', 'France', 'adri1cestpourTOI?', 'plop', 'plop', 'plop' ,0),
+	(7, 'Luc', 'Lana', 'blblblbl@essef.com', '18','avenue du derrière', '14360', 'Trouville', 'Thailande', 'Jaimelestomates888!', 'plop', 'plop', 'plop' ,0),
+	(8, 'Dicoco', 'Margeriti', 'bgpenne@caramail.fr', '69', 'boulevard du chemin', '40100', 'Bologne', 'Italie', '+grandde14cm', 'plop', 'plop', 'plop' ,0);
 
 	INSERT INTO etat_candidature (id_etat_candidature, libelle) VALUES
 	(1, 'reçu'),
