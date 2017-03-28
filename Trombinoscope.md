@@ -14,3 +14,4 @@ si bien que je peux identifier mes élèves et mes collègues pour la session ac
 1. Le stagiaire n'a accès qu'aux photos de ses camarades de classe.
 1. Le formateur n'a accès qu'aux photos de ses élèves et collègues sur la session active.
 1. S'il n'y a pas de photo, on aura une image de base d'un portrait 'vide'.
+1. Ni le formateur ni le stagiaire ne peuvent sauvegarder la photo sur leur machine (peut être ?).
