@@ -52,9 +52,9 @@ BEGIN
 	(2, 'BTS IRIS', 'la formation qu''il te faut !');
 
 	INSERT INTO session_formation (id_session, id_formation, date_debut, date_fin, est_ouverte) VALUES 
-	(1, 1, '2017-05-01', '2018-04-15', 'MASSY', 1),
-	(2, 1, '2016-06-01', '2017-05-08', 'MASSY', 0),
-	(3, 2, '2017-04-03', '2018-04-02', 'MASSY', 1);
+	(1, 1, '2017-05-01', '2018-04-15', 1),
+	(2, 1, '2016-06-01', '2017-05-08', 0),
+	(3, 2, '2017-04-03', '2018-04-02', 1);
 	
 	INSERT INTO candidature (id_personne, id_session, id_etat_candidature, date_effet) VALUES 
 	(1, 1, 1, '2018-01-15'), 
