@@ -3,7 +3,7 @@ Une application Web Java est totalement encapsulée dans un fichier war (Web arc
 Déployer consiste à envoyer cette archive du poste de développement au serveur de développement.
 
 ## Configuration
-L'application est déployée sur le serveur de développement : http://pcf306-009.vilgenis.massy, sur un serveur tomcat 8.0.27<br>
+L'application est déployée sur le serveur de développement : http://pcf306-009.vilgenis.massy, sur un serveur tomcat 8.0.27 (utilisateur tomcat, mot de passe tomcat)<br>
 Elle est accessible via : http://pcf306-009.vilgenis.massy:8080/SIOMassy2017.<br>
 La base de données MySQL ... se gère via : http://pcf306-009.vilgenis.massy/phpmyadmin.
 
