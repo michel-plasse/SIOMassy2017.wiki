@@ -13,4 +13,5 @@
 4_refusé --> [*]
 @enduml
 </pre>
+<img src="http://www.plantuml.com/plantuml/png/YzQALT3LjLCmZ2zAFRoyb0jAWyLCWEoqqkB3Ar54ZUAJy_FAyWjBWU98RB2SSNnYSd9gGGaMAOHXw3AcyOab9Qbv9QbSS1QwOGWcMCOiFZElEBaeiuGBpWABHsl5Si7jWOa00000">
 (voir le résultat UML sur <a href="http://www.plantuml.com/plantuml">http://www.plantuml.com/plantuml</a>)
