@@ -68,7 +68,7 @@
     </tr>
     <tr>
       <td></td>
-      <td>Postuler</td>
+      <td><a href="Postuler-%C3%A0-une-session">Postuler</a></td>
       <td>3</td>
       <td>Ghislain/Xavier</td>
     </tr>
