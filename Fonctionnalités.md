@@ -116,7 +116,7 @@
     </tr>
     <tr>
       <td></td>
-      <td>Créer une évaluation</td>
+      <td><a href="Créer-une-evaluation">Créer une évaluation</a></td>
       <td>5</td>
       <td>Thomas</td>
     </tr>
