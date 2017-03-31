@@ -44,7 +44,7 @@
     </tr>
     <tr>
       <td></td>
-      <td>Lister les sessions ouvertes</td>
+      <td><a href="Lister-sessions-ouvertes">Lister les sessions ouvertes</a></td>
       <td>2</td>
       <td>Thomas Adrien</td>
     </tr>
