@@ -64,6 +64,21 @@ BEGIN
         (5, 1, 5, '2018-02-25'),
         (6, 1, 6, '2018-02-26'),
         (1, 3, 4, '2018-02-26');
+
+        INSERT INTO `agriotes2017`.`formateur` (`id_personne`) VALUES ('7');
+        INSERT INTO `agriotes2017`.`formateur` (`id_personne`) VALUES ('8');
+
+        INSERT INTO module (nom) VALUES
+        ('Maths'),
+        ('PHP'),
+        ('Anglais'),
+        ('Discrimination');
+
+        INSERT INTO evaluation (id_module, id_formateur, id_session, intitule, date_effet) VALUES
+        (1,7,1, 'tartiflette', '2017-03-28'),
+        (2,8,1, 'patate', '2017-04-28'),
+        (3,8,1, 'poulet', '2017-05-28'),
+        (1,7,1, 'lasagne', '2017-06-28');
     COMMIT;
   END;
 END $$
