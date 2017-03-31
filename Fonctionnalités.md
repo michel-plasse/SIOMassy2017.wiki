@@ -194,7 +194,7 @@
     </tr>
     <tr>
       <td></td>
-      <td>Trombinoscope</td>
+      <td><a href="Trombinoscope">Trombinoscope</a></td>
       <td>5</td>
       <td>Gwen</td>
     </tr>
