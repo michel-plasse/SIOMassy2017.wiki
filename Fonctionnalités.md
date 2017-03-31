@@ -68,7 +68,7 @@
     </tr>
     <tr>
       <td></td>
-      <td><a href="Postuler-%C3%A0-une-session">Postuler</a></td>
+      <td><a href="Postuler-à-une-session">Postuler</a></td>
       <td>3</td>
       <td>Ghislain/Xavier</td>
     </tr>
@@ -98,7 +98,7 @@
     </tr>
     <tr>
       <td></td>
-      <td><a href="Espace-personnel-de-l'%C3%A9tudiant">Espace personnel de l'étudiant</a></td>
+      <td><a href="Espace-personnel-de-l'étudiant">Espace personnel de l'étudiant</a></td>
       <td>5</td>
       <td>Wendy</td>
     </tr>
@@ -122,7 +122,7 @@
     </tr>
     <tr>
       <td></td>
-      <td>Rentrer des notes (Ajax possible)</td>
+      <td><a href="Rentrer-des-notes">Rentrer des notes (Ajax possible)</a></td>
       <td>5</td>
       <td>Adrien</td>
     </tr>
