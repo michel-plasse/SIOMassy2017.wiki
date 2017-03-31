@@ -170,7 +170,7 @@
     </tr>
     <tr>
       <td></td>
-      <td>Créer un projet (formateur)</td>
+      <td><a href="Création-d'un-projet-multi-équipes">Créer un projet multi-équipes (formateur)</a></td>
       <td>7</td>
       <td>Sonia</td>
     </tr>
