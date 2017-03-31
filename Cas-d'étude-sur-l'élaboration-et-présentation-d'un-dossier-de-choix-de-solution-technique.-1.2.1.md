@@ -18,4 +18,4 @@ Pour palier à cet inconvénient nous créerons une vue qui sera "membre".
 - Pas de jointure à créer.
 
 ### Inconvénient :
--pour s'assurer qu'un projet ou une évaluation seront données par un formateur, il faudra créer les déclencheurs "before INSERT projet" et "before UPDATE projet", pareil pour évaluation.
+- pour s'assurer qu'un projet ou une évaluation seront données par un formateur, il faudra créer les déclencheurs "before INSERT projet" et "before UPDATE projet", pareil pour évaluation.
