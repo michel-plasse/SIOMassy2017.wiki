@@ -10,9 +10,9 @@ C'est l'espace à partir duquel un formateur aura accès aux divers informations
     * accéder au catalogue des formations.
 
 # Tests fonctionnels : 
-    * Je visualise mes informations personnelles à l'écran et je peux les modifier le cas échéant.
-    * La liste des projets des sessions dans lesquelles j'interviens s'affiche à l'écran.
-    * La liste des sessions dans lesquelles j'interviens s'affiche à l'écran.
-    * J'accède à la page de gestion des évaluations pour mes élèves.
-    * La liste des mes évaluations passées par mes élèves s'affiche à l'écran.
-    * J'accède au catalogue des formations.
+* Je visualise mes informations personnelles à l'écran et je peux les modifier le cas échéant.
+* La liste des projets des sessions dans lesquelles j'interviens s'affiche à l'écran.
+* La liste des sessions dans lesquelles j'interviens s'affiche à l'écran.
+* J'accède à la page de gestion des évaluations pour mes élèves.
+* La liste des mes évaluations passées par mes élèves s'affiche à l'écran.
+* J'accède au catalogue des formations.
