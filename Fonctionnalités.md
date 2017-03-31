@@ -14,7 +14,7 @@
     </tr>
     <tr>
       <td></td>
-      <td>S'inscrire</td>
+      <td>[S'inscrire](Inscription)</td>
       <td>1</td>
       <td>Gwen Wendy</td>
     </tr>
