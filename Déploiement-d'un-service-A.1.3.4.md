@@ -5,11 +5,11 @@ Déployer consiste à envoyer cette archive du poste de développement au serveu
 ## Configuration
 L'application est déployée sur le serveur de développement : http://pcf306-009.vilgenis.massy, sur un serveur tomcat 8.0.27 (utilisateur tomcat, mot de passe tomcat)<br>
 Elle est accessible via : http://pcf306-009.vilgenis.massy:8080/SIOMassy2017.<br>
-La base de données MySQL ... se gère via : http://pcf306-009.vilgenis.massy/phpmyadmin.
+La base de données MySQL 5.6.17 se gère via : http://pcf306-009.vilgenis.massy/phpmyadmin.
 
 ## Pour déployer l'application :
 Accéder à l'interface manager de tomcat : http://pcf306-009.vilgenis.massy/manager.<br>
-Depuis l'interface manager de tomcat, je sélectionne le fichier war du projet Netbeans (répértoire dist)  puis je l'envoie.
+Depuis l'interface manager de tomcat, je sélectionne le fichier war du projet Netbeans (répertoire dist)  puis je l'envoie.
 
 Le service est ainsi déployé.
 
