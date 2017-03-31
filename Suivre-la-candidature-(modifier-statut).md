@@ -1,4 +1,4 @@
-## Diagramme de séquence
+## Diagramme d'état
 <pre>
 @startuml
 [*] --> 1_reçu
