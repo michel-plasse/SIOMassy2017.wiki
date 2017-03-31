@@ -104,7 +104,7 @@
     </tr>
     <tr>
       <td></td>
-      <td>Ajouter/modifier sa photo (mobile)</td>
+      <td><a href="Ajouter-modifier-sa-photo-(mobile)">Ajouter/modifier sa photo (mobile)</a></td>
       <td>5</td>
       <td>Amilton</td>
     </tr>
