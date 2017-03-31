@@ -2,7 +2,7 @@
 <pre>
 @startuml
 [*] --> 1_reçu
-1_reçu --> 2_refusé
+1_reçu --> 4_refusé
 1_reçu --> 2_convoqué
 2_convoqué --> 3_accepté
 2_convoqué --> 4_refusé
