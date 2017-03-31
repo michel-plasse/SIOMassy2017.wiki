@@ -14,7 +14,7 @@
     </tr>
     <tr>
       <td></td>
-      <td><a href="../Inscription">S'inscrire</a></td>
+      <td><a href="Inscription">S'inscrire</a></td>
       <td>1</td>
       <td>Gwen Wendy</td>
     </tr>
