@@ -98,7 +98,7 @@
     </tr>
     <tr>
       <td></td>
-      <td>Féderer les actions relatives à l'espace personnel</td>
+      <td><a href="Espace-personnel-de-l'%C3%A9tudiant">Espace personnel de l'étudiant</a></td>
       <td>5</td>
       <td>Wendy</td>
     </tr>
