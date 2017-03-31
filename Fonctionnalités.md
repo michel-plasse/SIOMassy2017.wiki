@@ -80,7 +80,7 @@
     </tr>
     <tr>
       <td></td>
-      <td>Suivre la candidature (modifier statut)</td>
+      <td><a href="Suivre-la-candidature-(modifier-statut)">Suivre la candidature (modifier statut)</a></td>
       <td>5</td>
       <td>/</td>
     </tr>
