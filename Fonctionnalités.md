@@ -76,13 +76,13 @@
       <td></td>
       <td>Filtrer les candidatures</td>
       <td>4</td>
-      <td>Sonia Amilton</td>
+      <td>Sonia/Amilton</td>
     </tr>
     <tr>
       <td></td>
       <td><a href="Suivre-la-candidature-(modifier-statut)">Suivre la candidature (modifier statut)</a></td>
       <td>5</td>
-      <td>/</td>
+      <td>Sonia/Amilton</td>
     </tr>
     <tr>
       <td></td>
