@@ -176,7 +176,7 @@
     </tr>
     <tr>
       <td></td>
-      <td>Créer une équipe (stagiaire)</td>
+      <td><a href="Créer-une-équipe">Créer une équipe (stagiaire)</a></td>
       <td>7</td>
       <td>Ghislain</td>
     </tr>
