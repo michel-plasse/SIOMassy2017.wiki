@@ -9,7 +9,7 @@ La base de données se gère via : http://pcf306-009.vilgenis.massy/phpmyadmin.
 
 ## Pour déployer l'application :
 Accéder à l'interface manager de tomcat : http://pcf306-009.vilgenis.massy/manager.<br>
-Depuis l'interface manager de tomcat, je sélectionne le fichier war du projet Netbeans puis je l'envoie.
+Depuis l'interface manager de tomcat, je sélectionne le fichier war du projet Netbeans (répértoire dist)  puis je l'envoie.
 
 Le service est ainsi déployé.
 
