@@ -1,0 +1,1 @@
+C'est l'espace à partir duquel un formateur aura accès aux divers informations qui le concerne.
