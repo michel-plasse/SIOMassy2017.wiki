@@ -184,7 +184,7 @@
       <td></td>
       <td>Gérer une équipe (stagiaire)</td>
       <td>7</td>
-      <td>/</td>
+      <td>Ghislain</td>
     </tr>
     <tr>
       <td>Gestion des stagiaires (Gwen)</td>
