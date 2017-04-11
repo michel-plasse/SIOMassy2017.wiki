@@ -206,7 +206,7 @@
     </tr>
     <tr>
       <td>Gestion espace personnel Formateurs</td>
-      <td><a href="EspacePersonnelFormateur">Consulter l'espace personnel formateur</a></td>
+      <td><a href="Espace-personnel-des-formateurs">Consulter l'espace personnel formateur</a></td>
       <td></td>
       <td></td>
     </tr>
