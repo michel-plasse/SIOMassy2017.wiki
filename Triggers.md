@@ -33,3 +33,36 @@ BEGIN
 		SET MESSAGE_TEXT=v_msg, MYSQL_ERRNO=3001;
 	END IF;
 END $$
+````
+***
+# Trigger note
+````
+DELIMITER $$
+
+DROP TRIGGER IF EXISTS auto_insert_notes$$
+Create trigger auto_insert_notes
+AFTER INSERT ON evaluation
+FOR EACH ROW
+BEGIN
+    DECLARE est_termine BOOLEAN DEFAULT FALSE;
+    DECLARE v_id_personne INT;
+	-- Trouver les etudiants evalues
+    DECLARE lignes CURSOR FOR 
+    SELECT id_personne 
+    FROM candidature
+    WHERE id_session = NEW.id_session AND id_etat_candidature=6; -- inscrit
+	-- Boucler sur ces etudiants
+    OPEN lignes;
+    BEGIN
+		-- Sortir du bloc BEGIN quand on atteind la fin du curseur
+		DECLARE EXIT HANDLER FOR NOT FOUND SET est_termine = TRUE;
+		REPEAT
+			-- Recuperer les etudiants ligne a ligne
+			FETCH lignes INTO v_id_personne;
+            -- Inserer la note de cet etudiant
+			INSERT INTO note(id_evaluation, id_personne) VALUES(NEW.id_evaluation, v_id_personne);
+		UNTIL est_termine
+        END REPEAT;
+	 END;
+	 CLOSE lignes;
+END $$
