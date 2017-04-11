@@ -7,8 +7,9 @@ si bien que j'ai accès à toutes mes informations.
 
 ## Tests fonctionnels
 
-1. Les évaluations passées apparaissent (date, matière, formateur, notes) ainsi que les celles a venir.
-1. Consultations des information liés aux formations. 
-1. Consultation des projets de l'équipe (nom du projet, date de début, date limite, formateur).
-1. Consultation des données personnelles (prénom, nom, adresse, mail, formation(s), photo).
-1. Affiche l'équipe si l’étudiant est dans une équipe sinon il peut créer son équipe.
+1. Les évaluations passées apparaissent (date, matière, formateur, notes) ainsi que celles à venir.
+1. Le nom de la formation actuellement suivie est affichée, et via un clic renvoie vers sa page de détail. 
+1. Chaque projet de la session de formation en cours affiche : nom du projet, date de début, date limite, nom complet (prénom + nom) du formateur.
+1. Un clic sur le nom du projet affiche la page de celui-ci.
+1. Un clic sur le nom complet du formateur affiche sa page.
+1. Les données personnelles (prénom, nom, adresse, mail, photo) de l'étudiant sont affichées.
