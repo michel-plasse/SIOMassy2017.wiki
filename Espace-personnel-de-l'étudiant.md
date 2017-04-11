@@ -7,7 +7,8 @@ si bien que j'ai accès à toutes mes informations.
 
 ## Tests fonctionnels
 
-1. Les évaluations passées apparaissent (date, matière, formateur, notes) ainsi que celles à venir.
+1. Les évaluations passées apparaissent (date, matière, formateur, notes).
+1. Celles à venir affichent date, matière et formateur.
 1. Le nom de la formation actuellement suivie est affichée, et via un clic renvoie vers sa page de détail. 
 1. Chaque projet de la session de formation en cours affiche : nom du projet, date de début, date limite, nom complet (prénom + nom) du formateur.
 1. Un clic sur le nom du projet affiche la page de celui-ci.
