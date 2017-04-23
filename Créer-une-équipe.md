@@ -20,4 +20,4 @@ si bien que le formateur n'a pas à s'en charger et laisse les stagiaires s'orga
 
 *. Un membre n'est pas automatiquement ajouté à une équipe, il doit valider "son positionnement" (confirmation par mail?)
 
-* possible évolution
+*.possible évolution
