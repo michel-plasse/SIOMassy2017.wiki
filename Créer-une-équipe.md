@@ -12,11 +12,12 @@ si bien que le formateur n'a pas à s'en charger et laisse les stagiaires s'orga
 4. Un stagiaire ne peut pas créer plusieurs équipes pour un même projet.
 5. Le créateur de l'équipe fait automatique parti des membres de celle-ci.
 6. Seul les "créateurs d'équipes" peuvent ajouter des membres, les membres eux mêmes ne peuvent pas se positionner sur une équipe librement.
+7. Seul le créateur et les membres d'une équipe peuvent avoir accès aux détails (infos/coordonnées membres) de celle ci.
 
 ## ----
 
-7*. Un stagiaire peut envoyer une "demande" d'ajout au stagiaire gérant l'équipe.
+*. Un stagiaire peut envoyer une "demande" d'ajout au stagiaire gérant l'équipe.
 
-8*. Un membre n'est pas automatiquement ajouté à une équipe, il doit valider "son positionnement" (confirmation par mail?)
+*. Un membre n'est pas automatiquement ajouté à une équipe, il doit valider "son positionnement" (confirmation par mail?)
 
 * possible évolution
