@@ -72,33 +72,34 @@ END $$
 
 ````
 DELIMITER $$
+DROP TRIGGER IF EXISTS personne_before_insert_trigger$$
 CREATE TRIGGER personne_before_insert_trigger BEFORE INSERT ON personne
 FOR EACH ROW 
 BEGIN 
-IF (NEW.email REGEXP '([\\w-+]+(?:\\.[\\w-+]+)*@(?:[\\w-]+\\.)+[a-zA-Z]{2,7})' ) = 0 THEN 
+IF (NEW.email REGEXP '^[A-Z0-9._%-]+@[A-Z0-9.-]+\.[A-Z]{2,4}$' ) = 0 THEN 
   SIGNAL SQLSTATE '45000'
      SET MESSAGE_TEXT = 'Vous n''avez pas rentré un email.',
-     MYSQL_ERRNO = 3000;
+     MYSQL_ERRNO = 3002;
 END IF; 
 IF (NEW.no_tel REGEXP '/0[0-9]{9}/' ) = 0 THEN 
   SIGNAL SQLSTATE '45000'
      SET MESSAGE_TEXT = 'Vous n''avez pas rentré un numéro de téléphone.',
-     MYSQL_ERRNO = 3000;
+     MYSQL_ERRNO = 3003;
 END IF; 
 IF (NEW.code_postal REGEXP '[0-9]{5}' ) = 0 THEN 
   SIGNAL SQLSTATE '45000'
      SET MESSAGE_TEXT = 'Vous n''avez pas rentré un code postal.',
-     MYSQL_ERRNO = 3000;
+     MYSQL_ERRNO = 3004;
 END IF;
 IF (NEW.prenom REGEXP '[a-zA-ZàèìòùÀÈÌÒÙáéíóúýÁÉÍÓÚÝâêîôûÂÊÎÔÛãñõÃÑÕäëïöüÿÄËÏÖÜŸçÇßØøÅåÆæœ\']+' ) = 0 THEN 
   SIGNAL SQLSTATE '45000'
      SET MESSAGE_TEXT = 'Vous n''avez pas rentré un prénom.',
-     MYSQL_ERRNO = 3000;
+     MYSQL_ERRNO = 3005;
 END IF; 
 IF (NEW.nom REGEXP '[a-zA-ZàèìòùÀÈÌÒÙáéíóúýÁÉÍÓÚÝâêîôûÂÊÎÔÛãñõÃÑÕäëïöüÿÄËÏÖÜŸçÇßØøÅåÆæœ\']+' ) = 0 THEN 
   SIGNAL SQLSTATE '45000'
      SET MESSAGE_TEXT = 'Vous n''avez pas rentré un nom.',
-     MYSQL_ERRNO = 3000;
+     MYSQL_ERRNO = 3006;
 END IF; 
 END$$
 ````
