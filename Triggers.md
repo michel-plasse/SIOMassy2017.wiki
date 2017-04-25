@@ -76,30 +76,52 @@ DROP TRIGGER IF EXISTS personne_before_insert_trigger$$
 CREATE TRIGGER personne_before_insert_trigger BEFORE INSERT ON personne
 FOR EACH ROW 
 BEGIN 
-IF (NEW.email REGEXP '^[A-Z0-9._%-]+@[A-Z0-9.-]+\.[A-Z]{2,4}$' ) = 0 THEN 
-  SIGNAL SQLSTATE '45000'
-     SET MESSAGE_TEXT = 'Vous n''avez pas rentré un email.',
-     MYSQL_ERRNO = 3002;
-END IF; 
-IF (NEW.no_tel REGEXP '/0[0-9]{9}/' ) = 0 THEN 
-  SIGNAL SQLSTATE '45000'
-     SET MESSAGE_TEXT = 'Vous n''avez pas rentré un numéro de téléphone.',
-     MYSQL_ERRNO = 3003;
-END IF; 
-IF (NEW.code_postal REGEXP '[0-9]{5}' ) = 0 THEN 
-  SIGNAL SQLSTATE '45000'
-     SET MESSAGE_TEXT = 'Vous n''avez pas rentré un code postal.',
-     MYSQL_ERRNO = 3004;
-END IF;
-IF (NEW.prenom REGEXP '[a-zA-ZàèìòùÀÈÌÒÙáéíóúýÁÉÍÓÚÝâêîôûÂÊÎÔÛãñõÃÑÕäëïöüÿÄËÏÖÜŸçÇßØøÅåÆæœ\']+' ) = 0 THEN 
-  SIGNAL SQLSTATE '45000'
-     SET MESSAGE_TEXT = 'Vous n''avez pas rentré un prénom.',
-     MYSQL_ERRNO = 3005;
-END IF; 
-IF (NEW.nom REGEXP '[a-zA-ZàèìòùÀÈÌÒÙáéíóúýÁÉÍÓÚÝâêîôûÂÊÎÔÛãñõÃÑÕäëïöüÿÄËÏÖÜŸçÇßØøÅåÆæœ\']+' ) = 0 THEN 
-  SIGNAL SQLSTATE '45000'
-     SET MESSAGE_TEXT = 'Vous n''avez pas rentré un nom.',
-     MYSQL_ERRNO = 3006;
-END IF; 
+	IF (NEW.email REGEXP '^[A-Z0-9._%-]+@[A-Z0-9.-]+\.[A-Z]{2,4}$') = 0 THEN 
+	  SIGNAL SQLSTATE '45000'
+		 SET MESSAGE_TEXT = 'Le email doit être de la forme un.nom@un.domaine.',
+		 MYSQL_ERRNO = 3001;
+	END IF;
+	IF (NEW.no_tel REGEXP '^0[0-9]{9}$' ) = 0 THEN 
+	  SIGNAL SQLSTATE '45000'
+		 SET MESSAGE_TEXT = 'Le numéro de téléphone doit être composé de 10 chiffres (ex : 0123456789).',
+		 MYSQL_ERRNO = 3003;
+	END IF; 
+	IF (NEW.prenom REGEXP '^[-\'a-zA-ZàèìòùÀÈÌÒÙáéíóúýÁÉÍÓÚÝâêîôûÂÊÎÔÛãñõÃÑÕäëïöüÿÄËÏÖÜŸçÇßØøÅåÆæœ]+$' ) = 0 THEN 
+	  SIGNAL SQLSTATE '45000'
+		 SET MESSAGE_TEXT = 'Le prénom doit contenir uniquement des lettres, - ou ''.',
+		 MYSQL_ERRNO = 3005;
+	END IF; 
+	IF (NEW.nom REGEXP '^[-\'a-zA-ZàèìòùÀÈÌÒÙáéíóúýÁÉÍÓÚÝâêîôûÂÊÎÔÛãñõÃÑÕäëïöüÿÄËÏÖÜŸçÇßØøÅåÆæœ]+$' ) = 0 THEN 
+	  SIGNAL SQLSTATE '45000'
+		 SET MESSAGE_TEXT = 'Le nom doit contenir uniquement des lettres, - ou ''',
+		 MYSQL_ERRNO = 3006;
+	END IF; 
 END$$
+
+DROP TRIGGER IF EXISTS personne_before_update_trigger$$
+CREATE TRIGGER personne_before_update_trigger BEFORE UPDATE ON personne
+FOR EACH ROW 
+BEGIN 
+	IF (NEW.email REGEXP '^[A-Z0-9._%-]+@[A-Z0-9.-]+\.[A-Z]{2,4}$') = 0 THEN 
+	  SIGNAL SQLSTATE '45000'
+		 SET MESSAGE_TEXT = 'Le email doit être de la forme un.nom@un.domaine.',
+		 MYSQL_ERRNO = 3001;
+	END IF;
+	IF (NEW.no_tel REGEXP '^0[0-9]{9}$' ) = 0 THEN 
+	  SIGNAL SQLSTATE '45000'
+		 SET MESSAGE_TEXT = 'Le numéro de téléphone doit être composé de 10 chiffres (ex : 0123456789).',
+		 MYSQL_ERRNO = 3003;
+	END IF; 
+	IF (NEW.prenom REGEXP '^[-\'a-zA-ZàèìòùÀÈÌÒÙáéíóúýÁÉÍÓÚÝâêîôûÂÊÎÔÛãñõÃÑÕäëïöüÿÄËÏÖÜŸçÇßØøÅåÆæœ]+$' ) = 0 THEN 
+	  SIGNAL SQLSTATE '45000'
+		 SET MESSAGE_TEXT = 'Le prénom doit contenir uniquement des lettres, - ou ''.',
+		 MYSQL_ERRNO = 3005;
+	END IF; 
+	IF (NEW.nom REGEXP '^[-\'a-zA-ZàèìòùÀÈÌÒÙáéíóúýÁÉÍÓÚÝâêîôûÂÊÎÔÛãñõÃÑÕäëïöüÿÄËÏÖÜŸçÇßØøÅåÆæœ]+$' ) = 0 THEN 
+	  SIGNAL SQLSTATE '45000'
+		 SET MESSAGE_TEXT = 'Le nom doit contenir uniquement des lettres, - ou ''',
+		 MYSQL_ERRNO = 3006;
+	END IF; 
+END$$
+
 ````
