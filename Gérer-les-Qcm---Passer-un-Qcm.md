@@ -30,8 +30,8 @@ Pendant l'édition, une question peut être supprimée.
 ## Scénario utilisateur
 
 En tant qu'élève<br/>
-il m'est possible de passer un Qcm<br/>
-si bien que je peux évaluer mes connaissances sur un thème donné.
+il est possible de passer un Qcm<br/>
+si bien qu'il est possible d'évaluer ses connaissances sur un thème donné.
 
 ## Tests fonctionnels
 
