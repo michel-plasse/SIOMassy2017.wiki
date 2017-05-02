@@ -1,3 +1,5 @@
+### Gérer les Qcm (formateur)
+
 ## Scénario utilisateur
 
 En tant que Formateur<br/>
@@ -19,3 +21,23 @@ Pendant l'édition, une question peut être supprimée.
 7. Les Qcm archivés ne peuvent plus être passés par les élèves, mais les élèves l'ayant déjà réalisé peuvent toujours consulter leurs réponses.
 
 8. Dans son espace, le formateur a accès à la liste des qcms créés.
+
+
+***
+
+### Passer un Qcm (élève)
+
+## Scénario utilisateur
+
+En tant qu'élève<br/>
+il m'est possible de passer un Qcm<br/>
+si bien que je peux évaluer mes connaissances sur un thème donné.
+
+## Tests fonctionnels
+
+1. Un élève (une fois connecté/identifié) peut passer un qcm.
+2. Les réponses données ne sont envoyées/conservées qu'après validation.
+3. Une fois le qcm terminé (validé), l'élève accède aux réponses et à sa note (pourcentage de rép juste).
+4. Un Qcm ne peut être passé qu'une seule fois, si jamais l'élève essaye de repasser celui ci, il sera automatique redirigé vers sa page de résultat.
+5. un élève ne peut voir/passer uniquement les qcm valides et non archivés. 
+6. Si l'élève avait passé un qcm, désormais archivé, il peut tjs accéder à ses résultats.
