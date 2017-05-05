@@ -13,7 +13,8 @@ si bien que j'ai accès à toutes mes informations.
 1. Un aperçut des deux dernières évaluations est affiché, cliquer sur "Afficher toutes mes notes" affiche toute la liste, cliquer sur "Réduire" réduit la liste.
 1. Chaque projet de la session de formation en cours affiche : nom projet, date début, date limite, nom complet (prénom + nom) du formateur. Un aperçut des deux derniers projets est affiché, cliquer sur "Afficher tous mes projets" affiche toute la liste, cliquer sur "Réduire" réduit la liste.
 1. Un clic sur "Voir les équipes" affiche la page de l'équipe du projet.
-1. Les QCM passés et non passés apparaissent(module, nom):
+1. Les QCM passés et non passés apparaissent(module, nom):  
+
       Si le QCM à été passé, en cliquant sur "Consulter" on peut accéder à la correction de celui ci.
       Si le QCM n'a pas été passé, en cliquant sur "Passer" on peut accéder à la page afin de passer celui ci.
 
