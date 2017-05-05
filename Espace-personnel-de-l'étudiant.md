@@ -15,7 +15,8 @@ si bien que j'ai accès à toutes mes informations.
 1. Un clic sur "Voir les équipes" affiche la page de l'équipe du projet.
 1. Les QCM passés et non passés apparaissent(module, nom):  
 
-      Si le QCM à été passé, en cliquant sur "Consulter" on peut accéder à la correction de celui ci.
+      Si le QCM à été passé, en cliquant sur "Consulter" on peut accéder à la correction de celui ci.  
+
       Si le QCM n'a pas été passé, en cliquant sur "Passer" on peut accéder à la page afin de passer celui ci.
 
 
